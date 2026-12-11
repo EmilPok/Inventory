@@ -1,0 +1,20 @@
+{
+    "miecz": {
+        "waga": 100,
+        "ilosc": 1,
+        "cena": 10,
+        "wartosc": 100
+    },
+    "mikstura": {
+        "waga": 10,
+        "ilosc": 10,
+        "cena": 10,
+        "wartosc": 100
+    },
+    "zloto": {
+        "waga": 1,
+        "ilosc": 500,
+        "cena": 1,
+        "wartosc": 50
+    }
+}
